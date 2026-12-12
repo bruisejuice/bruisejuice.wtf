@@ -29,7 +29,7 @@
 :root {
   --header-clr: #FFF;
   --text-clr: #FFF;
-  --text-clr-alt: #F46A9E;
+  --text-clr-alt: #6565ff;
   --bg-clr: #231736;
   --muted-clr: #918B9B;
 }
@@ -163,7 +163,7 @@ p {
   flex-flow: column wrap;
   align-items: center;
   justify-content: center;
-  padding-top: 5em;
+  padding-top: 4em;
   margin: 0;
   gap: 4em;
 }
@@ -234,14 +234,14 @@ p {
   animation: appearY .5s ease-in-out 3.5s forwards;
 }
 
-.art-gallery {
+.standard-section {
   opacity: 0;
   padding-top: 4em;
   text-align: center;
   animation: appearY .5s ease-in-out 3.8s forwards;
 }
 
-.art-gallery p {
+.standard-section p {
   margin: 0;
   padding: 0;
 }
@@ -254,15 +254,6 @@ p {
     opacity: 1;
     transform: none;
   }
-}
-
-.music-showcase {
-  display: flex;
-  flex-flow: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  gap: 2em;
 }
 
 /* --- Badges --- */
@@ -307,6 +298,7 @@ body {
   padding: 0 10%;
   background-color: var(--bg-clr);
   color: var(--text-clr);
+  background: linear-gradient(180deg,rgba(35, 23, 54, 1) 0%, rgba(11, 7, 17, 1) 100%);
   font-family: "Inter Tight", sans-serif;
   font-weight: 500;
   font-size: 1.05rem;
@@ -425,6 +417,11 @@ li {
   }
 }
 
+iframe {
+  margin-top: 1rem;
+  border-radius: 25px;
+}
+
 /* --- Footer --- */
 
 footer {
@@ -461,7 +458,7 @@ footer {
     gap: 0;
   }
 
-  .art-gallery {
+  .standard-section {
     padding-top: 2em;
   }
   
@@ -515,6 +512,11 @@ footer {
 
   p {
     font-size: .9rem;
+  }
+
+  iframe {
+    width: 400px;
+    height: 225px;
   }
 
   .scroller[data-animated="true"] {
